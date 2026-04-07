@@ -1,0 +1,263 @@
+.app-shell {
+  padding: 24px;
+}
+
+.login-page {
+  min-height: 100vh;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.login-panel,
+.hero-text,
+.hero-card,
+.feature-card,
+.reservation-section {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dbe4ff;
+  border-radius: 20px;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.08);
+}
+
+.intro-panel {
+  padding: 40px;
+  text-align: left;
+}
+
+.intro-list {
+  margin: 24px 0 0;
+  padding-left: 20px;
+  color: #374151;
+}
+
+.intro-list li + li {
+  margin-top: 8px;
+}
+
+.login-form {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.login-form h2 {
+  margin: 0 0 8px;
+}
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.login-form input {
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 0.98rem;
+}
+
+.form-hint {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.form-error {
+  color: #dc2626;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.brand-subtitle {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+.topbar a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.text-button {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hero-section {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.hero-text {
+  padding: 40px;
+  text-align: left;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.description {
+  max-width: 560px;
+  margin-top: 16px;
+  color: #4b5563;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.primary-button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.secondary-button {
+  border: 1px solid #bfdbfe;
+  background: white;
+  color: #1d4ed8;
+}
+
+.hero-card {
+  padding: 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+}
+
+.card-label {
+  margin-bottom: 8px;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.hero-card h2 {
+  margin: 0 0 10px;
+}
+
+.hero-card span {
+  display: inline-block;
+  margin-top: 16px;
+  color: #047857;
+  font-weight: 700;
+}
+
+.features-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.feature-card {
+  padding: 24px;
+  text-align: left;
+}
+
+.feature-card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.reservation-section {
+  margin-top: 24px;
+  padding: 28px;
+  text-align: left;
+}
+
+.reservation-section h2 {
+  margin-top: 0;
+}
+
+.reservation-section ol {
+  margin: 16px 0 0;
+  padding-left: 20px;
+  color: #374151;
+}
+
+.reservation-section li + li {
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .login-page,
+  .hero-section,
+  .features-section {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .topbar-actions {
+    flex-wrap: wrap;
+  }
+
+  .intro-panel,
+  .hero-text,
+  .login-form {
+    padding: 28px;
+  }
+}
